@@ -1,0 +1,301 @@
+id,cliente,tecnico,tipo,status,cidade,tempo_atendimento,latitude,longitude
+1,Lucca da Rocha,Melina,Suporte,Concluido,Vitoria da Conquista,2,-14.873491923613363,-40.85442097350976
+2,Carlos Eduardo Pereira,Melina,Suporte,Concluido,Vitoria da Conquista,5,-14.857304435705702,-40.85782402965884
+3,Emanuel Rocha,Antonella,Instalação,Concluido,Vitoria da Conquista,4,-14.857660876313052,-40.83979747854481
+4,Luigi Vargas,Melina,Manutenção,Aberto,Itapetinga,5,-15.232670064744775,-40.23908059253508
+5,Bruna Porto,Diogo,Instalação,Concluido,Itapetinga,3,-15.232428786409436,-40.24760030046917
+6,Nicole Rodrigues,Maria Luiza,Manutenção,Aberto,Guanambi,1,-14.213725738209176,-42.799163640935724
+7,Isabella Pacheco,Melina,Instalação,Concluido,Guanambi,3,-14.230890363209888,-42.78052124269504
+8,Pedro Lucas Aragão,Paulo,Suporte,Concluido,Itapetinga,4,-15.248873237717083,-40.24709892208107
+9,Gustavo Henrique Novais,Antonella,Manutenção,Concluido,Itapetinga,1,-15.248412338805657,-40.23829114336037
+10,Carlos Eduardo Pereira,Diogo,Manutenção,Concluido,Vitoria da Conquista,2,-14.868381226890035,-40.85139042391503
+11,Yago Mendes,Melina,Manutenção,Concluido,Itapetinga,2,-15.247409768807463,-40.24785690727585
+12,Dante Rios,Vinícius,Manutenção,Concluido,Itapetinga,4,-15.256756308336271,-40.22954663044261
+13,Isabel da Luz,Melina,Instalação,Aberto,Guanambi,1,-14.21198632355746,-42.77594769742761
+14,Ísis Santos,Antonella,Instalação,Concluido,Itapetinga,3,-15.258585839975611,-40.23404948783139
+15,Nicole Rodrigues,Diogo,Manutenção,Concluido,Guanambi,1,-14.213156588801532,-42.77591327703463
+16,Marina Marques,Allana,Suporte,Concluido,Itapetinga,4,-15.249183630234395,-40.26225646472853
+17,Maria Cecília Novaes,Heloísa,Instalação,Concluido,Jequié,3,-13.872752310170764,-40.099203633186185
+18,Lucca da Rocha,Maria Luiza,Manutenção,Concluido,Vitoria da Conquista,3,-14.854932272610533,-40.85966094912872
+19,Isabella Pacheco,Paulo,Instalação,Concluido,Guanambi,4,-14.237827800620831,-42.77866042529817
+20,Vitor Gabriel Macedo,Paulo,Instalação,Concluido,Brumado,2,-14.193524124633338,-41.67231010960572
+21,Sr. Gael Nascimento,Allana,Manutenção,Concluido,Guanambi,1,-14.226411854508564,-42.78570970510099
+22,Emanuel Rocha,Diogo,Instalação,Aberto,Vitoria da Conquista,5,-14.844685035361971,-40.86001664104689
+23,Isabella Rezende,Antonella,Suporte,Concluido,Jequié,4,-13.854979565142838,-40.08579362926984
+24,Samuel da Cruz,Maria Luiza,Manutenção,Aberto,Jequié,5,-13.853870136862907,-40.09717776726094
+25,Guilherme Freitas,Ana Lívia,Instalação,Concluido,Guanambi,1,-14.236840614340267,-42.77219956583583
+26,Diogo Oliveira,Paulo,Instalação,Concluido,Itapetinga,1,-15.233855858738064,-40.24520135923959
+27,Lucca da Rocha,Ana Lívia,Instalação,Aberto,Vitoria da Conquista,4,-14.860805286145116,-40.85757206574522
+28,Carlos Eduardo Pereira,Vinícius,Suporte,Aberto,Vitoria da Conquista,1,-14.864216535803276,-40.83563632753355
+29,Aylla Sousa,Vinícius,Instalação,Concluido,Vitoria da Conquista,5,-14.850766538629255,-40.82523719763901
+30,Dr. Arthur Gabriel Novaes,Diogo,Instalação,Concluido,Vitoria da Conquista,1,-14.869967038836155,-40.83440636859446
+31,Ana Clara Mendes,Melina,Manutenção,Concluido,Jequié,4,-13.85979162251337,-40.08567760312519
+32,Alícia Costa,Gustavo Henrique,Instalação,Concluido,Guanambi,5,-14.230204232325153,-42.771392747107086
+33,Gustavo Henrique Novais,Ana Lívia,Suporte,Aberto,Itapetinga,5,-15.237929742373977,-40.24080114322942
+34,Esther Mendes,Heloísa,Suporte,Concluido,Brumado,5,-14.19301460457162,-41.664409738344204
+35,Ísis Santos,Ana Lívia,Suporte,Aberto,Itapetinga,4,-15.246522298487774,-40.23002231918924
+36,Olivia Cardoso,Paulo,Suporte,Concluido,Itapetinga,3,-15.237448885062415,-40.262549251746655
+37,Aylla Sousa,Ana Lívia,Suporte,Concluido,Vitoria da Conquista,5,-14.872278550265872,-40.85761113654874
+38,Heitor Pinto,Heloísa,Instalação,Concluido,Guanambi,3,-14.218811573891708,-42.76402701582848
+39,Bruna Rocha,Gustavo Henrique,Manutenção,Concluido,Itapetinga,2,-15.240748969173815,-40.23184625351453
+40,Helena Ferreira,Gustavo Henrique,Manutenção,Concluido,Guanambi,4,-14.215580291239435,-42.77223418722659
+41,Lunna da Cunha,Maria Luiza,Suporte,Concluido,Vitoria da Conquista,1,-14.879161597092804,-40.84355229821315
+42,Isabel Araújo,Diogo,Instalação,Aberto,Brumado,3,-14.2099399352302,-41.671467151703325
+43,Nicole da Rocha,Allana,Suporte,Aberto,Jequié,3,-13.872801480589679,-40.08363738018256
+44,Samuel da Cruz,Vinícius,Manutenção,Concluido,Jequié,5,-13.849910565501531,-40.06904502661725
+45,Alexandre Pinto,Antonella,Manutenção,Concluido,Guanambi,1,-14.215521762669306,-42.778893842792954
+46,Joaquim Souza,Maria Luiza,Manutenção,Concluido,Itapetinga,4,-15.255099844273902,-40.26355723658436
+47,Ana Clara Ramos,Maria Luiza,Manutenção,Concluido,Itapetinga,2,-15.26041318634037,-40.25856000885386
+48,Zoe Sá,Antonella,Manutenção,Concluido,Guanambi,1,-14.238771934649728,-42.791681877386075
+49,Pedro Miguel Gomes,Heloísa,Suporte,Aberto,Itapetinga,5,-15.244598440120546,-40.22926982088115
+50,Zoe Sá,Gustavo Henrique,Suporte,Concluido,Guanambi,5,-14.225529802072156,-42.77236231276573
+51,Léo Almeida,Melina,Manutenção,Concluido,Jequié,3,-13.85575472225724,-40.0782036479943
+52,Lucca da Rocha,Vinícius,Manutenção,Concluido,Vitoria da Conquista,5,-14.861614081254716,-40.8392320904093
+53,Srta. Emanuelly Pastor,Paulo,Suporte,Concluido,Itapetinga,2,-15.244888629199803,-40.250848619064904
+54,Lucca da Rocha,Diogo,Instalação,Concluido,Vitoria da Conquista,4,-14.844505147015502,-40.861762859374736
+55,Lara Pereira,Gustavo Henrique,Manutenção,Aberto,Itapetinga,5,-15.245127168632811,-40.267383490247795
+56,Lunna da Cunha,Maria Luiza,Instalação,Concluido,Vitoria da Conquista,1,-14.843880995273246,-40.84191287363742
+57,Gael Pacheco,Antonella,Manutenção,Concluido,Vitoria da Conquista,4,-14.880712958484699,-40.84860741777041
+58,Isabel Araújo,Maria Luiza,Instalação,Aberto,Brumado,3,-14.185114224882385,-41.660014121222396
+59,Mariane Brito,Melina,Instalação,Concluido,Brumado,3,-14.208216877565125,-41.6772890388093
+60,Lunna da Cunha,Vinícius,Suporte,Concluido,Vitoria da Conquista,1,-14.869291425443711,-40.84922395940809
+61,Léo Almeida,Gustavo Henrique,Manutenção,Concluido,Jequié,1,-13.869634028416561,-40.09103013441012
+62,Marcos Vinicius Aparecida,Diogo,Suporte,Aberto,Jequié,4,-13.856862998786276,-40.102555973826526
+63,Isabella Pacheco,Diogo,Manutenção,Concluido,Guanambi,5,-14.225280160768596,-42.783851629566016
+64,Léo Almeida,Diogo,Manutenção,Concluido,Jequié,2,-13.854022605219507,-40.100617499095286
+65,Ravi Cassiano,Melina,Suporte,Concluido,Vitoria da Conquista,4,-14.872910202758936,-40.85273981154792
+66,Bianca Montenegro,Heloísa,Suporte,Concluido,Vitoria da Conquista,1,-14.881627824719802,-40.830531803238
+67,Sr. Matheus Nunes,Heloísa,Suporte,Aberto,Itapetinga,3,-15.234505819707488,-40.23816349410544
+68,Alícia Costa,Gustavo Henrique,Instalação,Concluido,Guanambi,4,-14.208589203645571,-42.77717186288077
+69,Maria Cecília Novaes,Ana Lívia,Manutenção,Aberto,Jequié,1,-13.862856461381279,-40.09913397872272
+70,Brenda Camargo,Paulo,Manutenção,Aberto,Brumado,2,-14.194155306235372,-41.65526498102674
+71,Ana Carolina Novais,Gustavo Henrique,Suporte,Concluido,Brumado,1,-14.206605536309887,-41.66987418356043
+72,Natália Ribeiro,Vinícius,Manutenção,Concluido,Jequié,1,-13.83982136196397,-40.06732524102277
+73,Ana Lívia Vieira,Heloísa,Instalação,Concluido,Itapetinga,1,-15.238637848841421,-40.25296072496337
+74,Sabrina Rios,Gustavo Henrique,Suporte,Concluido,Guanambi,2,-14.215307940663278,-42.79502073298937
+75,Antônio Souza,Vinícius,Instalação,Concluido,Brumado,4,-14.210868182763177,-41.68481562619717
+76,Srta. Emanuelly Pastor,Paulo,Suporte,Concluido,Itapetinga,2,-15.24756513784146,-40.23034993029771
+77,Dr. Joaquim Montenegro,Diogo,Instalação,Concluido,Itapetinga,5,-15.25592511158037,-40.261532919584965
+78,Dra. Melissa Sousa,Vinícius,Manutenção,Concluido,Itapetinga,5,-15.256120777513217,-40.25530257957419
+79,Davi Miguel Pires,Melina,Instalação,Concluido,Guanambi,2,-14.206766136956105,-42.76206343494356
+80,Alexandre Pinto,Antonella,Manutenção,Concluido,Guanambi,2,-14.221887987102038,-42.78694061746529
+81,Erick Souza,Vinícius,Manutenção,Aberto,Vitoria da Conquista,2,-14.851178027282796,-40.825058652469416
+82,Dra. Helena Alves,Paulo,Instalação,Aberto,Vitoria da Conquista,1,-14.86909085261565,-40.82594460033733
+83,Ana Clara Mendes,Allana,Instalação,Concluido,Jequié,2,-13.876710569321611,-40.08400027603399
+84,Otto da Conceição,Heloísa,Suporte,Concluido,Brumado,5,-14.185030827498506,-41.65327830615371
+85,Marina Marques,Gustavo Henrique,Suporte,Concluido,Itapetinga,3,-15.240540048382242,-40.236712515093025
+86,Alícia Costa,Allana,Manutenção,Concluido,Guanambi,2,-14.238903519392686,-42.77180108059875
+87,Marcos Vinicius Aparecida,Diogo,Suporte,Concluido,Jequié,4,-13.844873253647892,-40.0880171101432
+88,Alexandre Pinto,Vinícius,Manutenção,Concluido,Guanambi,3,-14.228383899773739,-42.76518010414952
+89,Samuel da Cunha,Gustavo Henrique,Suporte,Concluido,Itapetinga,2,-15.234058645814208,-40.248645091383686
+90,Gustavo Alves,Vinícius,Manutenção,Concluido,Jequié,1,-13.863381575943503,-40.077973784649906
+91,Gustavo Alves,Maria Luiza,Suporte,Concluido,Jequié,5,-13.86066405405109,-40.09123313981104
+92,Ágatha da Mota,Ana Lívia,Suporte,Concluido,Vitoria da Conquista,2,-14.880726801168088,-40.84552876805891
+93,Allana Peixoto,Allana,Instalação,Concluido,Vitoria da Conquista,1,-14.859622279264459,-40.85317890491792
+94,Sr. Davi Lucca Rocha,Allana,Suporte,Aberto,Jequié,4,-13.863610992534543,-40.077758075643885
+95,Pedro Miguel Siqueira,Maria Luiza,Manutenção,Concluido,Guanambi,5,-14.233367677269559,-42.788024354164605
+96,Marcos Vinicius Aparecida,Melina,Manutenção,Concluido,Jequié,4,-13.848433400007195,-40.07525389508671
+97,Sr. Gael Nascimento,Paulo,Manutenção,Concluido,Guanambi,3,-14.237482615664248,-42.77571902946044
+98,Helena Ferreira,Maria Luiza,Manutenção,Aberto,Guanambi,4,-14.239715646876464,-42.79600424918142
+99,Sra. Camila Martins,Melina,Manutenção,Concluido,Brumado,2,-14.218619136061522,-41.663242212643766
+100,Nicolas Pires,Vinícius,Manutenção,Aberto,Vitoria da Conquista,4,-14.858187927259394,-40.826863444198985
+101,Isabel da Luz,Maria Luiza,Instalação,Concluido,Guanambi,5,-14.214665578829916,-42.77256296387663
+102,Gustavo Alves,Paulo,Suporte,Concluido,Jequié,5,-13.85945303843582,-40.10293009607841
+103,Lunna da Cunha,Allana,Manutenção,Concluido,Vitoria da Conquista,4,-14.849506440157889,-40.85594150898317
+104,Valentina Lopes,Heloísa,Suporte,Concluido,Vitoria da Conquista,5,-14.857883421397043,-40.84935848591268
+105,Lunna da Cunha,Gustavo Henrique,Instalação,Concluido,Vitoria da Conquista,3,-14.84957102293295,-40.82928534189143
+106,Liam Vasconcelos,Gustavo Henrique,Suporte,Aberto,Jequié,5,-13.876786231956611,-40.10215442306408
+107,Clara Cirino,Allana,Suporte,Aberto,Jequié,4,-13.856173811911079,-40.068989142578154
+108,Yago Mendes,Gustavo Henrique,Suporte,Aberto,Itapetinga,2,-15.257575848541519,-40.23011599041347
+109,Davi Miguel Pires,Diogo,Manutenção,Aberto,Guanambi,5,-14.214048098288787,-42.79030168777847
+110,Sr. Pedro Lucas Camargo,Maria Luiza,Instalação,Aberto,Vitoria da Conquista,2,-14.881874549575723,-40.84347516223009
+111,Aylla Sousa,Maria Luiza,Suporte,Concluido,Vitoria da Conquista,4,-14.862751471437903,-40.83034373749391
+112,Sabrina Rios,Diogo,Suporte,Concluido,Guanambi,5,-14.206874914080979,-42.7724562230908
+113,Olivia Cardoso,Allana,Suporte,Concluido,Itapetinga,3,-15.241678231398797,-40.24206464760978
+114,Brenda Camargo,Melina,Manutenção,Aberto,Brumado,5,-14.21081046696055,-41.67733810104422
+115,Ana Lívia Vieira,Antonella,Instalação,Concluido,Itapetinga,3,-15.250917088333996,-40.239201463899214
+116,Sr. Matheus Nunes,Allana,Instalação,Concluido,Itapetinga,4,-15.254621183295136,-40.259229674402164
+117,Yago Mendes,Paulo,Suporte,Concluido,Itapetinga,3,-15.264851227322701,-40.25006538231875
+118,Dante Rios,Antonella,Manutenção,Concluido,Itapetinga,1,-15.231620176101915,-40.25297181411445
+119,Ísis Santos,Gustavo Henrique,Instalação,Concluido,Itapetinga,5,-15.264991278919325,-40.24952128509479
+120,Isabel da Luz,Melina,Instalação,Concluido,Guanambi,5,-14.206176836952173,-42.76441079888296
+121,Vitor Gabriel Macedo,Ana Lívia,Suporte,Aberto,Brumado,5,-14.192702448992288,-41.68470682722371
+122,Liam Vasconcelos,Maria Luiza,Instalação,Concluido,Jequié,1,-13.849658287556098,-40.073445245976
+123,Isabella Rezende,Gustavo Henrique,Instalação,Concluido,Jequié,2,-13.87469496201897,-40.07525470564455
+124,Antony Araújo,Allana,Manutenção,Aberto,Jequié,5,-13.871886016041962,-40.07358476593612
+125,Brenda Camargo,Heloísa,Instalação,Concluido,Brumado,3,-14.185743987559151,-41.66150334965485
+126,Diogo Oliveira,Allana,Suporte,Concluido,Itapetinga,4,-15.234517438742428,-40.24056473100841
+127,Dr. Arthur Gabriel Novaes,Maria Luiza,Manutenção,Concluido,Vitoria da Conquista,3,-14.86290539892844,-40.85224263989168
+128,Sr. Davi Lucca Rocha,Allana,Manutenção,Concluido,Jequié,3,-13.852363432691492,-40.083318406595986
+129,Dra. Melissa Sousa,Diogo,Suporte,Concluido,Itapetinga,4,-15.261913373385958,-40.26528257783933
+130,Samuel da Cunha,Diogo,Suporte,Concluido,Itapetinga,2,-15.25612565559109,-40.25233169039682
+131,Dr. Arthur Gabriel Novaes,Diogo,Suporte,Concluido,Vitoria da Conquista,4,-14.871087024067334,-40.8497673106635
+132,Luigi Vargas,Allana,Manutenção,Aberto,Itapetinga,4,-15.262884258381034,-40.22819568470415
+133,Ravi Cassiano,Vinícius,Manutenção,Concluido,Vitoria da Conquista,3,-14.851619576876644,-40.83191560120561
+134,Dr. Caio da Mota,Maria Luiza,Suporte,Concluido,Itapetinga,5,-15.232025209235067,-40.24334716075806
+135,Ryan Mendes,Vinícius,Manutenção,Concluido,Vitoria da Conquista,3,-14.880550824722953,-40.85945076715865
+136,Pedro Miguel Siqueira,Melina,Manutenção,Concluido,Guanambi,5,-14.231756049126297,-42.772030591291205
+137,Gael Pacheco,Melina,Instalação,Concluido,Vitoria da Conquista,2,-14.843638877541705,-40.826058502944676
+138,Alícia Costa,Melina,Suporte,Concluido,Guanambi,3,-14.21524273919947,-42.77842789548291
+139,Sr. Matheus Nunes,Heloísa,Instalação,Concluido,Itapetinga,5,-15.256899681477512,-40.23157452369329
+140,Isabella Rezende,Maria Luiza,Instalação,Concluido,Jequié,1,-13.875148625780028,-40.07848120542154
+141,Joaquim Souza,Antonella,Manutenção,Aberto,Itapetinga,3,-15.266220801590395,-40.26291867958515
+142,Gustavo Alves,Ana Lívia,Suporte,Aberto,Jequié,2,-13.868342708156387,-40.092242772479864
+143,Dr. Joaquim Montenegro,Heloísa,Manutenção,Concluido,Itapetinga,3,-15.253611209928572,-40.25126459921268
+144,Maria Liz Novais,Paulo,Manutenção,Aberto,Jequié,2,-13.863487274120375,-40.09894048925078
+145,Valentina Lopes,Heloísa,Instalação,Concluido,Vitoria da Conquista,1,-14.872932169633795,-40.84995007872221
+146,Ester Moraes,Ana Lívia,Instalação,Concluido,Guanambi,2,-14.24164680479628,-42.78195708762281
+147,Davi Miguel Pires,Maria Luiza,Suporte,Concluido,Guanambi,5,-14.239513776533336,-42.77608338757882
+148,Olivia Cardoso,Maria Luiza,Suporte,Concluido,Itapetinga,5,-15.256521399748356,-40.26116273033643
+149,Marina Marques,Diogo,Suporte,Concluido,Itapetinga,5,-15.259817173057813,-40.26707780659999
+150,Aylla Sousa,Heloísa,Suporte,Concluido,Vitoria da Conquista,4,-14.864506010582158,-40.856947653996635
+151,Heitor Pinto,Allana,Manutenção,Concluido,Guanambi,5,-14.224930621247577,-42.785421964139054
+152,Clara Cirino,Melina,Manutenção,Concluido,Jequié,4,-13.861662720208475,-40.06590858595209
+153,Sr. Gael Nascimento,Gustavo Henrique,Manutenção,Concluido,Guanambi,1,-14.210666282121528,-42.78319203901815
+154,Nicole da Rocha,Paulo,Manutenção,Concluido,Jequié,2,-13.85090604152315,-40.08495728964686
+155,Nicolas Pires,Diogo,Suporte,Concluido,Vitoria da Conquista,3,-14.859111800979957,-40.85845217133021
+156,Mariane Brito,Ana Lívia,Suporte,Concluido,Brumado,5,-14.199843498350317,-41.67270658893374
+157,Maria Cecília Novaes,Maria Luiza,Suporte,Concluido,Jequié,4,-13.844345315583174,-40.100070575363446
+158,Mariane Brito,Antonella,Suporte,Concluido,Brumado,3,-14.185473249729686,-41.68021427148634
+159,Pedro Miguel Siqueira,Heloísa,Suporte,Concluido,Guanambi,4,-14.20366147361223,-42.79798521402381
+160,Theo Farias,Diogo,Manutenção,Concluido,Jequié,4,-13.873311666030473,-40.07593197952338
+161,Theo Farias,Heloísa,Manutenção,Concluido,Jequié,4,-13.846395503127745,-40.08284852325153
+162,Heloisa Ribeiro,Diogo,Instalação,Aberto,Guanambi,3,-14.229599594605215,-42.78418458312143
+163,Alícia Costa,Allana,Instalação,Concluido,Guanambi,1,-14.21997654437845,-42.79130506901217
+164,Sabrina Rios,Allana,Instalação,Concluido,Guanambi,4,-14.20868329921602,-42.79641253329379
+165,Dra. Helena Alves,Gustavo Henrique,Instalação,Aberto,Vitoria da Conquista,3,-14.856385034924152,-40.82986659755045
+166,Guilherme Vasconcelos,Paulo,Instalação,Aberto,Brumado,4,-14.1935319116764,-41.65694972869119
+167,Antony Araújo,Gustavo Henrique,Manutenção,Concluido,Jequié,3,-13.850224154297623,-40.08419152274595
+168,Alícia Costa,Gustavo Henrique,Suporte,Concluido,Guanambi,4,-14.221586971276682,-42.801068911421034
+169,Ravi Cassiano,Melina,Manutenção,Aberto,Vitoria da Conquista,2,-14.88034721770618,-40.84354111293803
+170,Sra. Camila Martins,Maria Luiza,Manutenção,Concluido,Brumado,5,-14.199960372292644,-41.67461156816668
+171,Alícia Costa,Diogo,Instalação,Concluido,Guanambi,1,-14.229227377748133,-42.794364143256615
+172,Bianca Montenegro,Diogo,Manutenção,Concluido,Vitoria da Conquista,2,-14.857966354574517,-40.825202696132564
+173,Helena Ferreira,Melina,Manutenção,Concluido,Guanambi,4,-14.219504731029236,-42.79802225555963
+174,Ana Clara Ramos,Paulo,Instalação,Aberto,Itapetinga,4,-15.258087208025017,-40.26647249691122
+175,Emanuel Rocha,Antonella,Instalação,Concluido,Vitoria da Conquista,5,-14.867830633857805,-40.85234186156172
+176,Sr. Pedro Lucas Camargo,Allana,Manutenção,Concluido,Vitoria da Conquista,3,-14.852697224905674,-40.84073831149136
+177,Samuel da Cruz,Gustavo Henrique,Instalação,Concluido,Jequié,5,-13.85690091473408,-40.07526079891085
+178,Isabel Araújo,Vinícius,Manutenção,Concluido,Brumado,1,-14.19922222656736,-41.677513187571286
+179,Henry Gabriel da Rocha,Antonella,Manutenção,Concluido,Jequié,5,-13.863144860540986,-40.0670508531775
+180,Joaquim Souza,Gustavo Henrique,Instalação,Concluido,Itapetinga,4,-15.261202674218689,-40.234104646070996
+181,Lucca da Rocha,Allana,Instalação,Concluido,Vitoria da Conquista,5,-14.864142239059204,-40.845292973324966
+182,Isabel da Luz,Allana,Suporte,Concluido,Guanambi,5,-14.230800939309164,-42.78572166718972
+183,Srta. Emanuelly Pastor,Melina,Manutenção,Aberto,Itapetinga,4,-15.257582707892345,-40.261602730531095
+184,Manuella Alves,Maria Luiza,Manutenção,Concluido,Brumado,3,-14.191350795219417,-41.66102291907245
+185,Dr. Arthur Gabriel Novaes,Allana,Instalação,Concluido,Vitoria da Conquista,5,-14.873217065336979,-40.853551255591256
+186,Olivia Cardoso,Paulo,Suporte,Concluido,Itapetinga,4,-15.26360554476491,-40.25606091506867
+187,Hellena Andrade,Diogo,Instalação,Concluido,Vitoria da Conquista,5,-14.871104204905802,-40.863021751169164
+188,Maria Luiza Caldeira,Diogo,Manutenção,Concluido,Vitoria da Conquista,2,-14.849340544222441,-40.85939124546702
+189,Lara Pereira,Ana Lívia,Instalação,Concluido,Itapetinga,4,-15.245002469608593,-40.24372167158545
+190,Samuel da Cruz,Allana,Manutenção,Concluido,Jequié,3,-13.859592509357219,-40.102946457081096
+191,Hellena Andrade,Heloísa,Instalação,Concluido,Vitoria da Conquista,4,-14.867645003117227,-40.83623730343764
+192,Heitor Pinto,Melina,Manutenção,Aberto,Guanambi,3,-14.209143728384303,-42.792938136398014
+193,Bruna Rocha,Paulo,Instalação,Concluido,Itapetinga,1,-15.259385075636633,-40.26539761413813
+194,Sra. Camila Martins,Allana,Suporte,Concluido,Brumado,2,-14.22168303439655,-41.65704138225077
+195,Ryan Mendes,Maria Luiza,Instalação,Concluido,Vitoria da Conquista,4,-14.878608408323114,-40.83733334799564
+196,Ágatha da Mota,Heloísa,Instalação,Concluido,Vitoria da Conquista,2,-14.86722017649353,-40.846777520153736
+197,Dra. Sara Gomes,Diogo,Instalação,Concluido,Vitoria da Conquista,2,-14.863221330230635,-40.861638764077526
+198,Valentina Lopes,Allana,Suporte,Aberto,Vitoria da Conquista,4,-14.847362927337608,-40.8559969679799
+199,Ana Vitória Pereira,Allana,Manutenção,Concluido,Guanambi,3,-14.236984896439486,-42.77284433939592
+200,Ravi Cassiano,Maria Luiza,Manutenção,Concluido,Vitoria da Conquista,5,-14.845503163804644,-40.853025340134394
+201,Antony Araújo,Heloísa,Suporte,Concluido,Jequié,4,-13.863544478178962,-40.081171999920485
+202,Brenda Camargo,Vinícius,Manutenção,Concluido,Brumado,1,-14.187753533861471,-41.676442486804085
+203,Maria Luiza Caldeira,Allana,Suporte,Concluido,Vitoria da Conquista,4,-14.852468936234699,-40.86199915240736
+204,Otto da Conceição,Antonella,Manutenção,Concluido,Brumado,2,-14.194607973393381,-41.68226934558734
+205,Marina Marques,Antonella,Suporte,Concluido,Itapetinga,2,-15.245654786682055,-40.251038495899856
+206,Raquel Cunha,Antonella,Suporte,Aberto,Brumado,4,-14.193772995857257,-41.67129872150755
+207,Luigi Vargas,Ana Lívia,Suporte,Concluido,Itapetinga,1,-15.236417605261094,-40.23633364125042
+208,Marina Marques,Vinícius,Suporte,Concluido,Itapetinga,2,-15.265419010258576,-40.2396618404534
+209,Sr. Matheus Nunes,Ana Lívia,Suporte,Concluido,Itapetinga,4,-15.259228377303739,-40.22804769369938
+210,Guilherme Freitas,Allana,Instalação,Concluido,Guanambi,5,-14.20954466916475,-42.8010901266304
+211,Gustavo Henrique Novais,Diogo,Manutenção,Concluido,Itapetinga,1,-15.261343388530243,-40.247261213777726
+212,Ágatha da Mota,Ana Lívia,Instalação,Aberto,Vitoria da Conquista,5,-14.879169943816185,-40.85534174475969
+213,Sr. Thomas Cirino,Maria Luiza,Manutenção,Concluido,Brumado,1,-14.213746963304235,-41.65080579702699
+214,Yago Mendes,Diogo,Manutenção,Concluido,Itapetinga,3,-15.243061370525954,-40.253053675978
+215,Noah Novais,Melina,Manutenção,Concluido,Itapetinga,3,-15.244674009112872,-40.228018490278096
+216,Davi Miguel Pires,Paulo,Instalação,Concluido,Guanambi,4,-14.229098018413383,-42.78889925946754
+217,Dr. Joaquim Montenegro,Ana Lívia,Manutenção,Concluido,Itapetinga,2,-15.231816947388136,-40.26035395679752
+218,Zoe Sá,Paulo,Suporte,Concluido,Guanambi,3,-14.221100561793511,-42.76538181867247
+219,Henry Gabriel da Rocha,Antonella,Manutenção,Concluido,Jequié,2,-13.862468133906459,-40.09961130315358
+220,Sr. Gael Nascimento,Vinícius,Manutenção,Concluido,Guanambi,4,-14.203635836686026,-42.79226446300379
+221,Ísis Santos,Melina,Manutenção,Concluido,Itapetinga,1,-15.244954191107636,-40.26668332317031
+222,Sr. Thomas Cirino,Gustavo Henrique,Instalação,Concluido,Brumado,3,-14.215348448969337,-41.670543444321396
+223,Sr. Davi Lucca Rocha,Paulo,Manutenção,Concluido,Jequié,3,-13.855229593474812,-40.09158090862922
+224,Pedro Miguel Siqueira,Melina,Manutenção,Aberto,Guanambi,3,-14.231498388147832,-42.77353755963488
+225,Allana Peixoto,Melina,Instalação,Concluido,Vitoria da Conquista,3,-14.8511886870792,-40.85008383751159
+226,Liam Vasconcelos,Ana Lívia,Suporte,Concluido,Jequié,2,-13.851319341817499,-40.09332143491235
+227,Antony Araújo,Ana Lívia,Suporte,Aberto,Jequié,3,-13.840534585678807,-40.09868900289201
+228,Dra. Melissa Sousa,Allana,Suporte,Concluido,Itapetinga,4,-15.238004869838973,-40.22957744277794
+229,Pedro Miguel Siqueira,Heloísa,Instalação,Concluido,Guanambi,2,-14.227225219011789,-42.7778112652086
+230,Antony Araújo,Maria Luiza,Suporte,Concluido,Jequié,3,-13.869574937422799,-40.093212112420424
+231,Ana Vitória Pereira,Paulo,Suporte,Concluido,Guanambi,1,-14.235264340691149,-42.78444440843693
+232,Yago Mendes,Maria Luiza,Instalação,Aberto,Itapetinga,2,-15.236494504894743,-40.25415494697085
+233,Pedro Miguel Gomes,Ana Lívia,Manutenção,Aberto,Itapetinga,1,-15.240424533894,-40.239015631517375
+234,Lunna da Cunha,Melina,Instalação,Concluido,Vitoria da Conquista,5,-14.846559858347291,-40.84623361569037
+235,Manuella Alves,Heloísa,Instalação,Aberto,Brumado,3,-14.203436145177713,-41.68406090674848
+236,Isabel Araújo,Paulo,Manutenção,Concluido,Brumado,1,-14.211250855591027,-41.66013704622804
+237,Dra. Helena Alves,Paulo,Manutenção,Concluido,Vitoria da Conquista,1,-14.862199910051613,-40.84828051939186
+238,Isabella Pacheco,Heloísa,Manutenção,Concluido,Guanambi,1,-14.211411686570436,-42.78223151906075
+239,Srta. Emanuelly Pastor,Paulo,Manutenção,Concluido,Itapetinga,1,-15.254962857923426,-40.24659276274059
+240,Bryan Alves,Paulo,Instalação,Aberto,Itapetinga,5,-15.263951834061048,-40.24161133022766
+241,Luigi Vargas,Allana,Manutenção,Concluido,Itapetinga,4,-15.259835946422522,-40.2357960813964
+242,Vinícius Castro,Allana,Manutenção,Concluido,Jequié,3,-13.837610755303189,-40.09881176438727
+243,Gael Pacheco,Heloísa,Manutenção,Aberto,Vitoria da Conquista,4,-14.845156848804308,-40.82621425634642
+244,Maria Cecília Novaes,Ana Lívia,Instalação,Concluido,Jequié,4,-13.864752406222799,-40.08611097547821
+245,Marcos Vinicius Aparecida,Maria Luiza,Instalação,Concluido,Jequié,2,-13.862326682533965,-40.102923676466595
+246,Bianca Montenegro,Melina,Manutenção,Concluido,Vitoria da Conquista,1,-14.876063156327268,-40.84902968021027
+247,Srta. Isabella Ferreira,Maria Luiza,Instalação,Aberto,Jequié,2,-13.846061618844905,-40.077965039680585
+248,Emanuel Rocha,Maria Luiza,Suporte,Concluido,Vitoria da Conquista,4,-14.851254830703528,-40.857267645780176
+249,Vinícius Castro,Gustavo Henrique,Instalação,Aberto,Jequié,5,-13.855845574717467,-40.08199585726252
+250,Manuella Alves,Heloísa,Suporte,Concluido,Brumado,5,-14.22042203757629,-41.6492191858235
+251,Allana Peixoto,Diogo,Suporte,Aberto,Vitoria da Conquista,1,-14.873085294644262,-40.85589452791136
+252,Nicole Rodrigues,Melina,Instalação,Concluido,Guanambi,1,-14.218585496719168,-42.77999384742052
+253,Carlos Eduardo Pereira,Allana,Suporte,Concluido,Vitoria da Conquista,3,-14.873426034927821,-40.83872283228741
+254,Isabel da Luz,Antonella,Suporte,Concluido,Guanambi,4,-14.215951840933876,-42.77989224316002
+255,Theo Farias,Antonella,Suporte,Concluido,Jequié,1,-13.860545275932802,-40.087905176502616
+256,Vitor Gabriel Vieira,Diogo,Manutenção,Concluido,Jequié,2,-13.843162453553852,-40.07228118127173
+257,Emanuel Rocha,Diogo,Suporte,Aberto,Vitoria da Conquista,5,-14.876631882091347,-40.84100963302027
+258,Hellena Andrade,Paulo,Manutenção,Concluido,Vitoria da Conquista,1,-14.870995233695643,-40.833809961815774
+259,Ester Moraes,Melina,Manutenção,Concluido,Guanambi,3,-14.21187413107115,-42.77346776424689
+260,Sr. Davi Lucca Rocha,Allana,Instalação,Concluido,Jequié,2,-13.86232258034007,-40.098145183546485
+261,Ana Lívia Vieira,Paulo,Suporte,Concluido,Itapetinga,4,-15.261837954121846,-40.25090366991211
+262,Esther Mendes,Melina,Instalação,Concluido,Brumado,2,-14.191732930143623,-41.67297053576866
+263,Nicolas Pires,Gustavo Henrique,Manutenção,Concluido,Vitoria da Conquista,2,-14.875202052372794,-40.83898801612301
+264,Bryan Alves,Allana,Manutenção,Concluido,Itapetinga,1,-15.231185019403544,-40.23351712437118
+265,Bryan Alves,Melina,Manutenção,Concluido,Itapetinga,3,-15.267831621577994,-40.23651715706341
+266,Ísis Santos,Heloísa,Manutenção,Concluido,Itapetinga,4,-15.258583218353516,-40.24423242210149
+267,Clara Cirino,Gustavo Henrique,Manutenção,Aberto,Jequié,5,-13.85375388777575,-40.102041975592044
+268,Olivia Cardoso,Paulo,Suporte,Concluido,Itapetinga,5,-15.264121719213279,-40.244685205201165
+269,Lucca da Rocha,Diogo,Suporte,Concluido,Vitoria da Conquista,5,-14.87435643332505,-40.83753957454509
+270,Marina Marques,Heloísa,Manutenção,Concluido,Itapetinga,3,-15.252024335546478,-40.24439991755732
+271,Nicole Rodrigues,Gustavo Henrique,Instalação,Concluido,Guanambi,1,-14.208269591199006,-42.79081122375503
+272,Maria Luiza Caldeira,Paulo,Suporte,Concluido,Vitoria da Conquista,2,-14.870293608013151,-40.854055607683605
+273,Pedro Miguel Siqueira,Ana Lívia,Suporte,Concluido,Guanambi,2,-14.215174054175025,-42.79874912378661
+274,Marcos Vinicius Aparecida,Gustavo Henrique,Manutenção,Concluido,Jequié,2,-13.855461561061123,-40.06630280919921
+275,Gustavo Alves,Heloísa,Instalação,Concluido,Jequié,3,-13.850013798965819,-40.07369668726814
+276,Sr. Matheus Nunes,Antonella,Manutenção,Aberto,Itapetinga,1,-15.257562474377798,-40.24060972270765
+277,Natália Ribeiro,Ana Lívia,Manutenção,Concluido,Jequié,4,-13.83783573312829,-40.070178911790514
+278,Dr. Joaquim Montenegro,Gustavo Henrique,Suporte,Aberto,Itapetinga,2,-15.235048029358333,-40.23902503809205
+279,Srta. Emanuelly Pastor,Diogo,Instalação,Concluido,Itapetinga,3,-15.267034142692935,-40.24265551704208
+280,Liam Vasconcelos,Melina,Suporte,Concluido,Jequié,3,-13.847588499754078,-40.0689398385887
+281,Isabel da Luz,Diogo,Manutenção,Concluido,Guanambi,1,-14.205069848211242,-42.79668343810067
+282,Sra. Camila Martins,Allana,Manutenção,Concluido,Brumado,5,-14.193717008262794,-41.68452397360179
+283,Otto da Conceição,Maria Luiza,Manutenção,Concluido,Brumado,1,-14.199452889324512,-41.64993000217027
+284,Sr. Gael Nascimento,Antonella,Manutenção,Aberto,Guanambi,2,-14.236924358587133,-42.784054426368385
+285,Ana Vitória Pereira,Paulo,Manutenção,Concluido,Guanambi,2,-14.234813046545963,-42.79912769631927
+286,Ravi Sampaio,Gustavo Henrique,Suporte,Concluido,Itapetinga,3,-15.26415468000185,-40.267181820220145
+287,Natália Ribeiro,Allana,Instalação,Concluido,Jequié,2,-13.855172251353226,-40.064011543975184
+288,Olivia Cardoso,Antonella,Instalação,Aberto,Itapetinga,5,-15.259356718729345,-40.24532273600071
+289,Lucca da Rocha,Gustavo Henrique,Instalação,Concluido,Vitoria da Conquista,1,-14.85358164229441,-40.85242373592753
+290,Ana Clara Mendes,Paulo,Suporte,Concluido,Jequié,1,-13.8438272294897,-40.0806389703526
+291,Vinícius Castro,Vinícius,Suporte,Concluido,Jequié,1,-13.875643300721574,-40.077274818105266
+292,Sr. Pedro Lucas Camargo,Antonella,Manutenção,Concluido,Vitoria da Conquista,1,-14.86853187335663,-40.82480313641717
+293,Samuel da Cruz,Antonella,Suporte,Aberto,Jequié,2,-13.856806391799582,-40.07214781035019
+294,Maria Porto,Vinícius,Instalação,Concluido,Guanambi,1,-14.211850201610476,-42.76354748966564
+295,Diogo Oliveira,Paulo,Instalação,Concluido,Itapetinga,3,-15.266868386843345,-40.22786941646898
+296,Joaquim Souza,Melina,Instalação,Aberto,Itapetinga,2,-15.267579638423227,-40.24344612548002
+297,Dr. Arthur Gabriel Novaes,Diogo,Manutenção,Concluido,Vitoria da Conquista,4,-14.871783682995135,-40.86238421997941
+298,Sr. Pedro Lucas Camargo,Vinícius,Suporte,Concluido,Vitoria da Conquista,2,-14.860230676252272,-40.848345095499866
+299,Ágatha da Mota,Vinícius,Manutenção,Aberto,Vitoria da Conquista,1,-14.844674910311157,-40.83049872401681
+300,Heloisa Ribeiro,Heloísa,Suporte,Concluido,Guanambi,3,-14.226001536453596,-42.78169369880107
